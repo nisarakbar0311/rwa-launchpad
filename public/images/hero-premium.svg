@@ -1,0 +1,44 @@
+ <svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1200" viewBox="0 0 2000 1200">
+   <defs>
+     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+       <stop offset="0" stop-color="#0B1F3A" />
+       <stop offset="0.45" stop-color="#132F5C" />
+       <stop offset="1" stop-color="#1D4ED8" />
+     </linearGradient>
+     <radialGradient id="glow" cx="70%" cy="28%" r="70%">
+       <stop offset="0" stop-color="#C8A96B" stop-opacity="0.24" />
+       <stop offset="1" stop-color="#C8A96B" stop-opacity="0" />
+     </radialGradient>
+     <radialGradient id="glow2" cx="22%" cy="70%" r="70%">
+       <stop offset="0" stop-color="#7DD3FC" stop-opacity="0.14" />
+       <stop offset="1" stop-color="#7DD3FC" stop-opacity="0" />
+     </radialGradient>
+     <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+       <feGaussianBlur stdDeviation="60" />
+     </filter>
+     <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+       <stop offset="0" stop-color="#C8A96B" stop-opacity="0" />
+       <stop offset="0.5" stop-color="#C8A96B" stop-opacity="0.55" />
+       <stop offset="1" stop-color="#C8A96B" stop-opacity="0" />
+     </linearGradient>
+   </defs>
+ 
+   <rect width="2000" height="1200" fill="url(#bg)" />
+   <circle cx="1450" cy="260" r="560" fill="url(#glow)" filter="url(#blur)" />
+   <circle cx="520" cy="820" r="640" fill="url(#glow2)" filter="url(#blur)" />
+ 
+   <!-- subtle "architecture" grid -->
+   <g opacity="0.22" stroke="#FFFFFF" stroke-opacity="0.22">
+     <path d="M130 980 C 520 780, 900 1090, 1280 900 C 1540 770, 1760 880, 1960 820" fill="none" stroke-width="2"/>
+     <path d="M130 1040 C 520 840, 900 1150, 1280 960 C 1540 830, 1760 940, 1960 880" fill="none" stroke-width="2"/>
+   </g>
+ 
+   <g opacity="0.35">
+     <rect x="1260" y="520" width="200" height="460" rx="22" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+     <rect x="1485" y="440" width="250" height="540" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+     <rect x="1215" y="650" width="130" height="330" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+   </g>
+ 
+   <rect x="140" y="210" width="820" height="2" fill="url(#line)" opacity="0.75"/>
+ </svg>
+
