@@ -59,7 +59,7 @@ export default function Home() {
 
                 <Fade delay={0.05}>
                   <h1 className="font-display mt-6 text-4xl font-semibold leading-[1.05] tracking-tight text-[#0B1F3A] sm:text-5xl">
-                    Invest in{" "}
+                    Invest- in{" "}
                     <span className="text-[#C8A96B]">real-world assets</span>{" "}
                     with on-chain settlement.
                   </h1>
